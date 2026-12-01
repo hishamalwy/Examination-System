@@ -1,6 +1,6 @@
 # Examination System
 
-Atos final project. An online examination system with an ASP.NET Core API in `ExaminationSystem-API`. The Angular front end lives in the separate repository [ExaminationSystem-Angular](https://github.com/hishamalwy/ExaminationSystem-Angular).
+Atos final project. An online examination system with an ASP.NET Core API in `ExaminationSystem-API`.
 
 ## What it has
 
