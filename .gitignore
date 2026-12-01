@@ -1,0 +1,7 @@
+# Build output and IDE files
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+node_modules/
