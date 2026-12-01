@@ -1,6 +1,6 @@
 # Examination System
 
-Atos final project: an online examination system. ASP.NET Core 8 Web API with SQL Server, JWT authentication and role-based access (Admin and Student).
+Atos final project: an online examination system. ASP.NET Core 8 Web API with EF Core and SQL Server, JWT authentication and role-based access (Admin and Student).
 
 ## Features
 
@@ -17,8 +17,10 @@ Atos final project: an online examination system. ASP.NET Core 8 Web API with SQ
 
 ```
 ExaminationSystem-API/
-  Domain/      entities (Subject, Question, Choice, Exam, StudentExam, ...) and interfaces
-  WebUI/       controllers, SignalR hub, Program.cs, configuration
+  Domain/          entities (Subject, Question, Choice, Exam, StudentExam, ...) and interfaces
+  Application/     DTOs and email templates
+  Infrastructure/  EF Core DbContext, migrations, JWT config, SendGrid email service
+  WebUI/           controllers, SignalR hub, Program.cs, configuration
 ExaminationSystem-Sql/   Script.sql, backup (.bak) and .bacpac of the database
 ```
 
